@@ -1,7 +1,6 @@
 from pathlib import Path
 from typing import Dict
 
-
 def p1():
     f = open("inputs/inputd1.txt", "r")
     hist = dict()
